@@ -124,7 +124,7 @@ def plot_accuracy_comparison(
         else:
             model_displays.append(m.split("/")[-1])
     plt.xticks(indices, model_displays, fontsize=10, fontweight="bold")
-    plt.ylim(0, 60)
+    plt.ylim(0, 105)
 
     plt.axhline(25.0, color="#d62728", linestyle=":", linewidth=1.2, label="Random Guessing (25%)")
     plt.legend(frameon=True, fontsize=9, loc="upper right")
